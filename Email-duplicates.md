@@ -1,1 +1,3 @@
+Many individual emails and other documents appear multiple times within the dataset, so de-duplication is necessary for running queries and other analyses. We are identifying primary considerations and strategies at this point. 
+
 We have discussed a number of ways to identify duplicate emails. In general there are two ways a document could recur in the archive: if it was sent to multiple recipients whose emails were collected, or if it was included in a larger thread. Some emails or documents appear many times (probably over ten). 
