@@ -1,0 +1,1 @@
+The next step in database construction, after each text file is created and named appropriately, is to start extracting data from the files to create key-value pairs representing the variables of key interest for database organization. Priorities include time stamps and named entity extraction.
