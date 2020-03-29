@@ -86,5 +86,11 @@ Analysis of this thread points to a couple of key findings. The style of email h
      It remains unclear what email servers LSS and SB are using. Furthermore, the formatting of email (A) is not explained. Email (A) should be formatted by email (B), which is from BW but may not be Apple mail because it does not end with “Sent from my iPhone.” So, it might be that BW is on a desktop computer. He may still be using a different client than LSS and SB because email (A) includes a “mailto:” hyperlink and the others do not.
     I think the next steps may be exporting emails from different clients to explore the types of formatting exported by each one. I also think that it would be helpful to come up with some sort of decisive model for email formatting.
 
+---
+
+deq14_Part008
+deq14_Part0014
+deq14_Part0110
+
 
 
