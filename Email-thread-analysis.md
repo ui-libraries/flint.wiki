@@ -110,7 +110,7 @@ The first two pages contain a footer with the date 6/20/2012--about a month afte
 
 Section 2: Chronology of exchange
 
-INSERT TABLE
+![](http://ec2-34-207-224-50.compute-1.amazonaws.com/images/Screen%20Shot%202020-04-24%20at%206.37.24%20PM.png)
 
 What is happening?
 D Worthington responds to J Markstrom’s (unincluded) question with a quote (copy-pasted) from S Butler (DEQ). S Butler says ???
@@ -172,7 +172,7 @@ There are halftone lines between B/C, C/D, and D/E. All lines appear to be sligh
 
 Section 2: Chronology of exchange
 
-INSERT TABLE HERE
+![](http://ec2-34-207-224-50.compute-1.amazonaws.com/images/Screen%20Shot%202020-04-24%20at%206.41.04%20PM.png)
 
 What is happening?
 MG says he has attached report, which they should review before holidays.
