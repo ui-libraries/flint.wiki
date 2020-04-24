@@ -88,9 +88,107 @@ Analysis of this thread points to a couple of key findings. The style of email h
 
 ---
 
-deq14_Part008
-deq14_Part0014
-deq14_Part0110
+deq14_Part008 Write-Up (Zadeh)
+
+Introduction:
+deq 14_part0008.pdf consists of two attachments (see deq 14_part0007.pdf) which appears to have been printed out and scanned. The first two pages are separate from the last page as far as their page numbering.
+
+Section 1: Descriptors
+Since this thread was printed out, this document contains page numbers in the header and dates in the footer that suggest that the first two pages are separate from the third page.
+
+Emails A and D are similar in format.
+Both start with name of recipient at header, followed by bolded line.
+In D, the bolded line is barely visible ostensibly due to scanning.
+They have identical “From...To…” headers.
+BUT, they have different typeface in the body.
+Email A’s typeface includes a different typeface for the copy-pasted portion (Comic Sans, which S Butler has typed in before).
+Emails B and C are similar in format.
+They have identical typeface and “From...To…” headers.
+The first two pages are a set, separate from the last page, as indicated by their page numbers
+The first two say “Page 1 of 2” and “Page 2 of 2” respectively, while the third says “Page 1 of 1.”
+The first two pages contain a footer with the date 6/20/2012--about a month after the exchanges happened. The third page contains a footer with the date 9/30/2011--the day after this email was sent.
+
+Section 2: Chronology of exchange
+
+INSERT TABLE
+
+What is happening?
+D Worthington responds to J Markstrom’s (unincluded) question with a quote (copy-pasted) from S Butler (DEQ). S Butler says ???
+7 months later, R Freeman says he is working with JM to pull info needed for application “referenced above” (in email A). He says they are having trouble getting EM Brown to sign it because he needs Treasury approval.
+WV says they can take an electronic copy as a placeholder, but says they need it in by end of day that day. Ends with “Good luck.”
+A few hours later, RF emails saying that Flint has decided not to pursue “DWRF funding for Project No. 7310-10” for FY 2012 due to budgetary concerns.
+
+Findings:
+It appears that the parent email’s From/To heading is usually spaced in two columns, followed by threaded emails spaced in one column, right-justified. This could be a way to distinguish between parent and threaded emails.
+
+Questions:
+Why does the third page not have a Bates number? 
+Why does the first and third page start with the recipient’s name on top of line?
+
+-----
+
+deq14_Part0014 Write-Up (Zadeh)
+
+Descriptor Notes -- DEQ 14_Part0014 pg1 (Bates #: 000033):
+“From” to “Attachments” are bold + left justified.
+Values following the colon after “From” to “Attachments” are indented.
+Names under CC are divided by semicolon, except for the last one (no semicolon).
+RE: means a reply.
+Attachment not hyperlinked.
+Chronologically, earlier emails are at the bottom of the PDF. 
+Parent email:
+1st in doc, last chronologically
+Bold black line to start first email
+Other emails:
+In reverse chronological order in doc
+Separated by half-tone line
+Outlier: 2nd email in thread is data, and 1st chronologically; not separated by line.
+Possibly exported from Outlook, because in News Release, there is a (in tiny size font) error message that says “Outlook prevented automatic download” of the image
+Emails contained within email (see: email #6) are not separated by half-tone line
+
+Questions:
+Why are some names followed by “mailto:” hyperlinks?
+Why does the font size slightly change in some of the messages?
+Why is the first email in the thread (top of page, email #6) formatted differently (spacing) than the others?
+
+-----
+
+deq14_Part0110 Write-Up Zadeh
+
+Introduction:
+deq 14_part0110.pdf ostensibly contains attachments, but none that I can find in the deq 14 folder.
+
+Section 1: Descriptors
+
+Emails A, B, and D have the same From/To (F/T) headers.
+Email C’s F/T header appears almost the same, but is slightly smaller (?)
+All of the emails have different typefaces for their bodies.
+Email A appears to be TNR.
+B is a larger typeface, halftone.
+C contains no body text.
+D appears with the same typeface as F/T headers of A, B, and D.
+E appears with the same typeface as A, B, D, but in halftone.
+There are halftone lines between B/C, C/D, and D/E. All lines appear to be slightly different in weight (although B/C and D/E are very close).
+
+Section 2: Chronology of exchange
+
+INSERT TABLE HERE
+
+What is happening?
+MG says he has attached report, which they should review before holidays.
+MP says to AR they should look at report to see if they have “everything requested to date.”
+AR forwards this message to KT.
+KT asks AR (and other DEQs) to review an interim response she has crafted in response to their letter (what letter?). She asks if Nov 9 is correct date of letter.
+SB confirms Nov 9th date.
+
+Findings:
+It appears that the parent email’s From/To heading is usually spaced in two columns, followed by threaded emails spaced in one column, right-justified. This could be a way to distinguish between parent and threaded emails.
+
+Questions:
+Why are all the typefaces different?
+Why are the lines where they are?
+Two occur before forwards, but one does not.
+
 
 
 
