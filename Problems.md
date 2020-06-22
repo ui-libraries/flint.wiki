@@ -1,4 +1,5 @@
 This page contains problems.
+(ETA: this is referring to the DEQ portion of the dataset, the only one we're working with so far)
 
 * There are 534 (~2% of emails) From:'s that have no sender. For most of these (407) it is because the values were displaced below the keys in the headers (ex: deq01_Part316, [textfile](http://d1us66xhqwx73c.cloudfront.net/deq01_b379_4227_4228_1.txt)). (The remaining emptys are not a problem because the name is just separated from the key by a new line, this is easily fixable.) As is evident in the example, this is also a problem for the receiver, timestamp, and subject. I spent some time seeing if there was an easy coding fix and I don't think there is, because there is a lot of variation in how many keys there are (e.g. some have attachments, Ccs, some don't). Since there aren't a huge number of these, this might be something to have students do manually in the future.
 
