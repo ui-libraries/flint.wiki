@@ -47,11 +47,11 @@ em_deqf sorts the data by email.
 ![](http://ec2-34-207-224-50.compute-1.amazonaws.com/images/unnamed5.png)
 
 For TYPE A duplicates, we go to step 4A and for TYPE B duplicates to step 4B.
- 
-Step 5B:  
+
+**Step 5B:**  
 As a note, for right now, any empty From: is given the placeholder NOSENDER and any empty Date:/Sent: is given the placeholder NOTIMESTAMP. These placeholders are necessary because they do represent the presence of an email header, but they cannot tell us about which ones are duplicates and which ones are unique. These are weeded out in the variable em_deqfB. Thus, we now have a list of unique emails and where they occur--those with more than 1 file are Type B duplicates.
 
-Step 5A: This takes a similar rearranging and we end with the list in variable ems_deqfB. The output is structured similarly to em_deqfB, but instead of the unit being an individual email, it is a sequence of all the emails on that page or bookmark (which could still be only one). The output for em_deqfA is visualized below.
+**Step 5A:** This takes a similar rearranging and we end with the list in variable ems_deqfB. The output is structured similarly to em_deqfB, but instead of the unit being an individual email, it is a sequence of all the emails on that page or bookmark (which could still be only one). The output for em_deqfA is visualized below.
 
 ![](http://ec2-34-207-224-50.compute-1.amazonaws.com/images/unnamed4.png)
 
